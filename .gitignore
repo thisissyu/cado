@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+data/*/raw/*
+!data/*/raw/SHA256SUMS
+data/derived/
+data/cladder/*.csv
+runs/
+queue/
+cache/
+logs/

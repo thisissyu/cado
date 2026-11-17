@@ -1,0 +1,28 @@
+[project]
+name = "cado"
+version = "0.1.0"
+description = "Causal-engine-guided multi-agent data optimization"
+requires-python = "==3.11.*"
+dependencies = [
+  "torch==2.6.0",
+  "transformers==5.16.1",
+  "peft==0.20.0",
+  "accelerate",
+  "liger-kernel==0.8.5",
+  "setuptools",
+  "huggingface_hub[hf_xet]",
+  "numpy",
+  "scipy",
+  "scikit-learn",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu124" }
+
+[[tool.uv.index]]
+name = "pytorch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
+explicit = true
+
+[tool.uv]
+package = false
